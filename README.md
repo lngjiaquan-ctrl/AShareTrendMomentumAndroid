@@ -1,0 +1,2 @@
+# AShareTrendMomentumAndroid
+A股趋势动量量化系统
